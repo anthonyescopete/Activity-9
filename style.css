@@ -1,0 +1,9 @@
+body {
+    background-color: lightblue;
+}
+ 
+.header {
+    background-color: white;
+    text-align: center;
+    padding: 10px;
+}
